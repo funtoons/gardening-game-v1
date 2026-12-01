@@ -1,0 +1,34 @@
+/* Emberleaf Garden — styles.css
+   One job: the page chrome around the canvas. The game itself is drawn
+   on the canvas; this file only centers it and keeps the page quiet. */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #22381a;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#game {
+  display: block;
+  touch-action: none;
+  background: #e8f5d8;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.45);
+}
+
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
